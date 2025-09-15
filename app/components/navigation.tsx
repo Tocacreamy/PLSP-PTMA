@@ -6,9 +6,11 @@ import { HiMenu } from "react-icons/hi";
 
 const Navigation = () => {
   const navigation = [
-    { text: "Home", link: "/home" },
-    { text: "Read", link: "/read" },
-    { text: "Login", link: "/login" },
+    { text: "BERANDA", link: "/" },
+    { text: "TENTANG", link: "/" },
+    { text: "PERATURAN", link: "/" },
+    { text: "PENDIRIAN LSP", link: "/" },
+    { text: "MATERI PELATIHAN", link: "/" },
   ];
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolling, setisScrolling] = useState(false);
@@ -24,6 +26,7 @@ const Navigation = () => {
       scrollTimeout = setTimeout(() => {
         setisScrolling(false);
       }, 150);
+      setIsMenuOpen(false);
     };
 
     window.addEventListener("scroll", handleScroll);
@@ -37,41 +40,49 @@ const Navigation = () => {
     setIsMenuOpen(!isMenuOpen);
   };
   return (
-    <header className=" flex h-16 fixed w-full items-center ">
+    <header className=" flex h-16 fixed w-full items-center justify-center text-sm">
       <nav
-        className={`transition transition-discrete flex items-center gap-1 container bg-linear-to-r from-blue-muhi to-green-muhi md:bg-amber-400 sm:bg-green-600 h-12 relative px-2 rounded-xl mx-2 hover:opacity-100 delay-50 
+        className={` transition justify-between transition-discrete flex items-center gap-1 container bg-linear-to-r from-blue-muhi to-green-muhi  h-12 relative px-2 rounded-xl mx-2 hover:opacity-100 delay-50 
           ${
             isAtTop || isMenuOpen || isScrolling
               ? "opacity-100"
               : "opacity-40 hover:opacity-100"
           }`}
       >
-        <button>
-          <HiMenu
-            onClick={toggleMenu}
-            color="white"
-            className="block md:hidden transition delay-75 ease-in-out size-8 hover:scale-110"
-          />
-        </button>
-        <div
-          className={`
+        {/* LEFT NAV */}
+        <div className="flex ">
+          <button>
+            <HiMenu
+              onClick={toggleMenu}
+              color="white"
+              className="block lg:hidden transition delay-50 ease-in-out size-8 hover:scale-110 active:scale-95"
+            />
+          </button>
+          <div
+            className={`shadow-md lg:shadow-none absolute top-14 left-0 bg-gray-200 backdrop-blur-xl text-gray-800 lg:text-white rounded-xl h-fit w-80 flex flex-col overflow-hidden transition-all duration-300 ease-in-out lg:static lg:flex-row lg:items-center lg:w-auto lg:bg-transparent lg:overflow-visible lg:gap-1
             ${
               isMenuOpen
-                ? isScrolling
-                  ? setIsMenuOpen(!isMenuOpen)
-                  : "fixed"
-                : `hidden`
-            }  top-15 bg-green-muhi rounded-xl  h-fit  w-80 flex flex-col  overflow-clip transition delay-75 ease-in-out `}
-        >
-          {navigation.map((nav) => (
-            <Link
-              key={nav.link}
-              href={nav.link}
-              className=" py-2 px-2 hover:bg-blue-muhi text-white"
-            >
-              {nav.text}
-            </Link>
-          ))}
+                ? "opacity-100 visible"
+                : "opacity-0 invisible lg:opacity-100 lg:visible"
+            }
+          `}
+          >
+            {navigation.map((nav) => (
+              <button
+                key={nav.text}
+                className=" lg:py-2 py-3 px-2 hover:bg-gray-300  lg:hover:bg-white/20 lg:rounded-xl text-start w-full lg:text-center lg:text-nowrap"
+              >
+                {nav.text}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* RIGHT NAV */}
+        <div>
+          <Link href="/" className=" bg-white/20 hover:scale-105 h-fit mx-2 p-2 rounded-xl w-fit flex text-white transition ease-in-out duration-75 delay-50 active:scale-95 border-1 border-white">
+            LOGIN
+          </Link>
         </div>
       </nav>
     </header>
