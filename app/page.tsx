@@ -2,10 +2,13 @@ import React from "react";
 
 const page = () => {
   return (
-    <div className="container py-20  h-screen">
-      <section className="h-screen ">sasdfgsd</section>
+    <>
+      {/* UPDATE INFORMATION */}
+      <section className="h-screen container bg-gray-100 pt-16 ">
+        
+      </section>
       <section className="h-screen "></section>
-    </div>
+    </>
   );
 };
 
