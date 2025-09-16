@@ -3,16 +3,10 @@
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import { HiMenu } from "react-icons/hi";
+import { navigationsLink } from "@/lib/navigationData";
 
 const Navigation = () => {
-  const navigation = [
-    { text: "BERANDA", link: "/" },
-    { text: "TENTANG", link: "/" },
-    { text: "PERATURAN", link: "/" },
-    { text: "PENDIRIAN LSP", link: "/" },
-    { text: "MATERI PELATIHAN", link: "/" },
-    { text: "DASHBOARD", link: "/dashboard" },
-  ];
+
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolling, setisScrolling] = useState(false);
   const [isAtTop, setIsAtTop] = useState(true);
@@ -68,7 +62,7 @@ const Navigation = () => {
             }
           `}
           >
-            {navigation.map((nav) => (
+            {navigationsLink.map((nav) => (
               <button
                 key={nav.text}
                 className=" lg:py-2 py-3 px-2  hover:bg-green-muhi hover:text-white  lg:hover:bg-white/20 lg:rounded-xl text-start w-full lg:text-center lg:text-nowrap  active:bg-green-muhi active:text-white"
