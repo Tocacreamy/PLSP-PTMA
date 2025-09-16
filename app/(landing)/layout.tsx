@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-import Navigation from "../components/customs/navigation";
+import "../globals.css";
+import Navigation from "../../components/customs/navigation";
 import { Poppins } from "next/font/google";
+import Footer from "@/components/customs/footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -37,6 +38,7 @@ export default function RootLayout({
       >
         <Navigation />
         <main className="flex flex-col items-center">{children}</main>
+        <Footer/>
       </body>
     </html>
   );

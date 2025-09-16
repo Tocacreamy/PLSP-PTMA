@@ -11,6 +11,7 @@ const Navigation = () => {
     { text: "PERATURAN", link: "/" },
     { text: "PENDIRIAN LSP", link: "/" },
     { text: "MATERI PELATIHAN", link: "/" },
+    { text: "DASHBOARD", link: "/dashboard" },
   ];
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolling, setisScrolling] = useState(false);
@@ -72,7 +73,7 @@ const Navigation = () => {
                 key={nav.text}
                 className=" lg:py-2 py-3 px-2  hover:bg-green-muhi hover:text-white  lg:hover:bg-white/20 lg:rounded-xl text-start w-full lg:text-center lg:text-nowrap  active:bg-green-muhi active:text-white"
               >
-                {nav.text}
+                <Link href={nav.link}>{nav.text}</Link>
               </button>
             ))}
           </div>

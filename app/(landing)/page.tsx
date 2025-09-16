@@ -1,5 +1,5 @@
 import React from "react";
-import InfoCarousel from "../components/customs/infoCarousel";
+import InfoCarousel from "../../components/customs/infoCarousel";
 
 const page = () => {
   const images = ["/web.jpg", "/web2.jpg"];
