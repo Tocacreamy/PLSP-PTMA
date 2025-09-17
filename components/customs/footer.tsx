@@ -1,5 +1,5 @@
 import React from "react";
-import { navigationsLink } from "@/lib/navigationData";
+import { navigationsLink } from "@/lib/types";
 import Link from "next/link";
 const Footer = () => {
   return (
@@ -32,7 +32,10 @@ const Footer = () => {
 
         {/* KONTEN FOOTER */}
         <div id="contents_footer" className="flex flex-wrap">
-          <div id="shortlink" className="mt-8 basis-1/2 md:basis-1/3 xl:basis-1/4 ">
+          <div
+            id="shortlink"
+            className="mt-8 basis-1/2 md:basis-1/3 xl:basis-1/4 "
+          >
             <h1 className="font-bold mb-2">AKSI CEPAT</h1>
             <div className="flex flex-col pl-2 gap-1">
               {navigationsLink.map((nav) => (
@@ -46,7 +49,10 @@ const Footer = () => {
               ))}
             </div>
           </div>
-          <div id="tentang" className="mt-8 basis-1/2  md:basis-1/3 xl:basis-1/4 ">
+          <div
+            id="tentang"
+            className="mt-8 basis-1/2  md:basis-1/3 xl:basis-1/4 "
+          >
             <h1 className="font-bold mb-2">TENTANG KAMI </h1>
             <div className="flex flex-col pl-2 gap-1 ">
               {navigationsLink.map((nav) => (

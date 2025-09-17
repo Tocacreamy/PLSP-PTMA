@@ -3,7 +3,7 @@
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
 import { HiMenu } from "react-icons/hi";
-import { navigationsLink } from "@/lib/navigationData";
+import { navigationsLink } from "@/lib/types";
 
 const Navigation = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -11,30 +11,6 @@ const Navigation = () => {
   const [isAtTop, setIsAtTop] = useState(true);
 
   const menuRef = useRef<HTMLDivElement>(null);
-
-  // useEffect(() => {
-  //   let scrollTimeout: NodeJS.Timeout;
-
-  //   const handleScroll = () => {
-  //     setIsAtTop(window.scrollY === 0);
-
-  //     setisScrolling(true);
-  //     clearTimeout(scrollTimeout);
-  //     scrollTimeout = setTimeout(() => {
-  //       setisScrolling(false);
-  //     }, 150);
-  //     setIsMenuOpen(false);
-  //   };
-
-  //   window.addEventListener("scroll", handleScroll);
-  //   document.addEventListener("mousedown", handleScroll);
-
-  //   return () => {
-  //     document.removeEventListener('mousedown', handleScroll)
-  //     window.removeEventListener("scroll", handleScroll);
-  //     clearTimeout(scrollTimeout);
-  //   };
-  // }, []);
 
   useEffect(() => {
     let scrollTimeout: NodeJS.Timeout;
@@ -82,7 +58,7 @@ const Navigation = () => {
   };
 
   return (
-    <header className="z-999 flex h-16 fixed w-full items-center justify-center text-sm">
+    <header className="z-50 flex h-16 fixed w-full items-center justify-center text-sm">
       <nav
         className={`border-1 border-white/40 backdrop-blur-md transition justify-between transition-discrete flex items-center gap-1 container  h-12 relative px-2 rounded-xl mx-2 hover:opacity-100 delay-50 duration-100  ease-in-out
           ${
@@ -101,7 +77,7 @@ const Navigation = () => {
           </button>
           <div
             ref={menuRef}
-            className={`shadow-md lg:shadow-none absolute top-14 left-0 bg-gray-300/90   text-gray-800 lg:text-white rounded-xl h-fit w-80 flex flex-col overflow-hidden transition-all duration-300 ease-in-out lg:static lg:flex-row lg:items-center lg:w-auto lg:bg-transparent lg:overflow-visible lg:gap-1
+            className={`border-white border-1 sm:border-0 shadow-md lg:shadow-none absolute top-14 left-0 bg-gray-100   text-gray-800 lg:text-white rounded-xl h-fit w-80 flex flex-col overflow-hidden transition-all duration-300 ease-in-out lg:static lg:flex-row lg:items-center lg:w-auto lg:bg-transparent lg:overflow-visible lg:gap-1
             ${
               isMenuOpen
                 ? "opacity-100 visible "
