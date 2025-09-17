@@ -33,11 +33,7 @@ const Navigation = () => {
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
-      if (
-        isMenuOpen &&
-        menuRef.current &&
-        !menuRef.current.contains(event.target as Node)
-      ) {
+      if (isMenuOpen) {
         setIsMenuOpen(false);
       }
     };
@@ -69,7 +65,7 @@ const Navigation = () => {
       >
         {/* LEFT NAV */}
         <div className="flex ">
-          <button onClick={toggleMenu} className="lg:hidden">
+          <button onClick={toggleMenu} className="lg:hidden ">
             <HiMenu
               color="white"
               className="block  transition delay-50 ease-in-out size-8 hover:scale-110 active:scale-95"
@@ -80,7 +76,9 @@ const Navigation = () => {
             className={`border-white border-1 sm:border-0 shadow-md lg:shadow-none absolute top-14 left-0 bg-gray-100   text-gray-800 lg:text-white rounded-xl h-fit w-80 flex flex-col overflow-hidden transition-all duration-300 ease-in-out lg:static lg:flex-row lg:items-center lg:w-auto lg:bg-transparent lg:overflow-visible lg:gap-1
             ${
               isMenuOpen
-                ? "opacity-100 visible "
+                ? isScrolling
+                  ? closeMenu()
+                  : "opacity-100 visible"
                 : "opacity-0 invisible lg:opacity-100 lg:visible"
             }
           `}

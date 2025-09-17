@@ -40,7 +40,7 @@ const Footer = () => {
             <div className="flex flex-col pl-2 gap-1">
               {navigationsLink.map((nav) => (
                 <Link
-                  className="border-1 border-transparent hover:border-white box-border p-1 rounded-sm w-fit"
+                  className="border-b-1 border-transparent hover:border-white box-border mx-1 pt-1 w-fit"
                   key={nav.text}
                   href={nav.link}
                 >
@@ -57,7 +57,7 @@ const Footer = () => {
             <div className="flex flex-col pl-2 gap-1 ">
               {navigationsLink.map((nav) => (
                 <Link
-                  className="border-1 border-transparent hover:border-white box-border p-1 rounded-sm w-fit"
+                  className="border-b-1 border-transparent hover:border-white box-border mx-1 pt-1 w-fit"
                   key={nav.text}
                   href={nav.link}
                 >
@@ -74,7 +74,7 @@ const Footer = () => {
             <div className="flex flex-col pl-2 gap-1">
               {navigationsLink.map((nav) => (
                 <Link
-                  className="border-1 border-transparent hover:border-white box-border p-1 rounded-sm w-fit"
+                  className="border-b-1 border-transparent hover:border-white box-border mx-1 pt-1 w-fit"
                   key={nav.text}
                   href={nav.link}
                 >
