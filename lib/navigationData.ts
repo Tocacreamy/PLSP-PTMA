@@ -5,7 +5,7 @@ export type NavLink = {
 
 export const navigationsLink: NavLink[] = [
   { text: "BERANDA", link: "/" },
-  { text: "TENTANG", link: "/" },
+  { text: "TENTANG", link: "/tentang" },
   { text: "PERATURAN", link: "/" },
   { text: "PENDIRIAN LSP", link: "/" },
   { text: "MATERI PELATIHAN", link: "/" },
