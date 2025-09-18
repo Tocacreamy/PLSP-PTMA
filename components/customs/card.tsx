@@ -15,7 +15,7 @@ const Card = ({ title, imageUrl, date }: Card) => {
           className=" h-full min-w-1/3 w-1/3 sm:w-full sm:h-2/3 object-cover  rounded-lg md:rounded-lg"
         />
         <div className="px-4 sm:px-0 sm:pt-2">
-          <p className="text-sm text-gray-500 mb-2">{date}</p>
+          <p className="text-sm text-gray-500 mb-1">{date}</p>
           <h3 className="text-base md:text-lg font-semibold text-gray-800 leading-5">
             {title}
           </h3>

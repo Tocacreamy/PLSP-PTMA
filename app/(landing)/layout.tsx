@@ -37,7 +37,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} ${poppins.variable} antialiased `}
       >
         <Navigation />
-        <main className="flex flex-col items-center">{children}</main>
+        <main className="flex flex-col items-center antialiased h-auto">{children}</main>
         <Footer/>
       </body>
     </html>

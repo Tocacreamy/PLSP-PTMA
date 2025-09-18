@@ -99,7 +99,7 @@ const Navigation = () => {
         {/* RIGHT NAV */}
         <div>
           <Link
-            href="/"
+            href="/user"
             className=" bg-white/20 hover:scale-105 h-fit mx-2 p-2 rounded-xl w-fit flex text-white transition ease-in-out duration-75 delay-50 active:scale-95 border-1 border-white"
           >
             LOGIN
