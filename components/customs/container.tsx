@@ -5,7 +5,7 @@ import { FaRegNewspaper } from 'react-icons/fa6';
 
 const Container = ({ title, children }: Container) => {
   return (
-    <section className=" py-4  px-2 sm:px-0 ">
+    <section className=" py-4  px-2 sm:px-4 ">
       <div className="flex items-center  text-center gap-2 pb-4 ml-2">
         <FaRegNewspaper className=" scale-120 text-green-muhi"  />
         <h2 className="text-base sm:text-xl font-semibold text-gray-600  ">
